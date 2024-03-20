@@ -1,9 +1,9 @@
 # Overview
 For those who want to maintain and push data to the you will need to be a member of the JGEnglishLab github group. 
 To push new data to the visualizer you will need to
-1. Clone the repository locally.
-2. Add new data as it is generated.
-3. Commit and push the new data when you are ready for it to go live.
+1. Clone the repository locally
+2. Add new data as it is generated
+3. Commit and push the new data when you are ready for it to go live
 
 # Clone the repository
 Start by cloning the JGEnglishLab.github.io repository. 
@@ -25,7 +25,7 @@ When you have new data that you are want to go live there are a few steps that y
 ## Add raw data
 All of the raw data should be kept in /dms/data/raw_data.
 
-The raw data is assumed to look like this. `wrangle.R` takes this input format and converts it to data used by the visualizer
+The raw data is assumed to look like this. `wrangle.R` takes this input format and converts it to data used by the visualizer.
 
 
 <img width="428" alt="Screen Shot 2024-03-20 at 3 12 32 PM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/546d71e7-8482-4bb0-8ad6-7ea690f73012">
@@ -34,3 +34,38 @@ The conditions are listed along the top row. The mutation names are listed along
 
 
 Another important not is that `wrangle.R` assumes all insertions to `G`, `GS`, or `GSG`. They are labeled as i1, i2, and i3 respectively. If you start using other insertions you will need to modify `wrangle.R`
+
+## Download gnomad file
+Start by going to the [gnomad website](https://gnomad.broadinstitute.org/).
+
+Search for your protein of interest.
+
+Make sure that the variant that you pulled up is the exact same as the one that you are used in your DMS.
+
+Once you are sure that you have the correct variant pulled up scroll down to the "gnomAD variants" section. Uncheck `pLoF`, `Synonymous` and `Other`. Make sure `Missense / Inframe indel` is the only box checked. Then click `Export variants to CSV`. Put the downloaded file in the `gnomad/` dirctory.
+
+
+<img width="1100" alt="Screen Shot 2024-03-20 at 3 50 06 PM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/806d9dfd-ed5f-435b-ae85-b7031824c960">
+
+## Modify metaData.tsv
+The `metaData.tsv` file helps to map input files to your protein. There are 4 columns in `metaData.tsv`. 
+
+1. protein
+This is the name of the protein. This is how the name will show up in the drop down of the visualization.
+
+![Screen Shot 2024-03-20 at 4 02 30 PM](https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/21a26138-cff7-4143-bbb9-d1795ea58fa4)
+
+2. raw_file
+Put the exact name of the raw file that you put in the `raw_file` directory.
+
+3. gpcrdb_id
+You only need to add this if the protein that you are adding is a gpcr. To find the gpcrdb go to the [gpcr_db website](https://gpcrdb.org/). Search the your gpcr. The name in the parenthesis is the gpcrdb_id. For example, when I search GPR68, I can see that "ogr1_human" is the gpcrdb_id. 
+
+<img width="588" alt="Screen Shot 2024-03-20 at 4 13 49 PM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/9d660a15-2d69-4ba4-998b-b632d85ad09b">
+
+4. gnomad_file
+Put the exact name of the gnomad file that you put in the `gnomad/` dirctory.
+
+## Modify description.json
+
+## Download snakeplot from gpcrdb
