@@ -89,4 +89,15 @@ After it is installed. Open the directory where you cloned the repository. Then 
 That should open a tab in your internet browser. Click on dms_vis.html to open the visualization. This will pull up a local version of the visualization. Verify that everything looks right. If it does then you are ready to push your data.
 
 ## Going live
+To go live, open the directory where you cloned the repository in the terminal. If you type `git status` you should see a list of things that have been changed. 
 
+You will need to `git add` the files that you want to commit. Specifically you should `git add` the following files.
+1. metaData.tsv
+2. dms_data_wrangled.csv
+3. The file you added to the gnomad directory
+4. The file you added to the raw_data dirctory
+5. The file you added to the snake directory (If a gpcr)
+6. description.json
+
+After you've used `git add` to add those files. Do `git status` one more time to make sure that you added everything that you want.
+Then commit the changes by typing `git commit -m "..."` (Replace the ... with a message describing the changes you are about to make. Then type `git push`. Once the push has finished your new data should be live!
