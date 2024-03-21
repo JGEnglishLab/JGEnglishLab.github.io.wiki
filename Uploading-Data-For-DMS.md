@@ -79,32 +79,32 @@ After expanding all the squares click the download button and select the "SVG" o
 
 
 ## Run wrangle.R
-wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the directory. So if you do not want lose the original, give it a new name or save it somewhere else. 
+wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the `/dms/data/directory`. So if you do not want lose the original, give it a new name or save it somewhere else. 
 
-To run wrangle.R simply open a terminal in the directory that contains `wrangle.R` and run `Rscript wrangle.R`.
+To run wrangle.R simply open a terminal in the `/dms/data` and run `Rscript wrangle.R`.
 
 # Commit and push the new data
 
 ## Checking it locally
 
-Before you actually push anything to github, I recommend that you test the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Click on the extension window 
-<img width="28" alt="Screen Shot 2024-03-21 at 11 25 38 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/1f2a4677-ba4a-4dc7-b0ed-7d29f22dc3b1"> and install "Live Server"
+Before you actually push anything to GitHub, I recommend that you test the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Click on the extension window 
+<img width="28" alt="Screen Shot 2024-03-21 at 11 25 38 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/1f2a4677-ba4a-4dc7-b0ed-7d29f22dc3b1"> and install the "Live Server" extension.
 <img width="211" alt="Screen Shot 2024-03-21 at 11 26 37 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/34fb974b-5ef6-4d3b-ad9d-37096f9f8a68">
 
 After it is installed. Open the directory in Visual Studio Code where you cloned the repository. Then click "Go Live" button. (Should be on the bottom right hand side of the screen.)<img width="88" alt="Screen Shot 2024-03-21 at 11 29 56 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/2f27b242-baf5-4fa9-b645-6c80c2856c3d">
 
-That should open a tab in your internet browser. Click on dms_vis.html to open the visualization. This will pull up a local version of the visualization. Verify that everything looks right. If it does then you are ready to push your data.
+That should open a tab in your internet browser. Click on dms_vis.html to open the visualization. (It may be in the `JGEnglishLab.gihub.io/` folder.) This will pull up a local version of the visualization. Verify that everything looks right. If it does then you are ready to push your data.
 
 ## Going live
-To go live, open the directory where you cloned the repository in the terminal. If you type `git status` you should see a list of things that have been changed. 
+To go live, open a terminal where you cloned the repository. If you type `git status` you should see a list of files that have been changed. 
 
 You will need to `git add` the files that you want to commit. Specifically you should `git add` the following files.
-1. metaData.tsv
-2. dms_data_wrangled.csv
-3. The file you added to the gnomad directory
-4. The file you added to the raw_data dirctory
-5. The file you added to the snake directory (If a gpcr)
-6. description.json
+1. `metaData.tsv`
+2. `dms_data_wrangled.csv`
+3. The file you added to the `dms/data/gnomad` directory
+4. The file you added to the `dms/data/raw_data` dirctory
+5. The file you added to the `dms/data/snake` directory (If a gpcr)
+6. `description.json`
 
 After you've used `git add` to add those files. Do `git status` one more time to make sure that you added everything that you want.
-Then commit the changes by typing `git commit -m "..."` (Replace the ... with a message describing the changes you are about to make. Then type `git push`. Once the push has finished your new data should be live!
+Then commit the changes by typing `git commit -m "..."` (Replace the ... with a message describing the changes you are about to make.) Then type `git push`. Once the push has finished your new data should be live!
