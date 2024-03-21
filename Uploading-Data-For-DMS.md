@@ -1,6 +1,6 @@
 # Overview
-For those who want to maintain code and push new data to the visualization you will need to be a member of the JGEnglishLab github group. 
-To push new data to the visualizer you will need to
+For those who want to maintain code and push new data to the visualization, you will need to be a member of the JGEnglishLab GitHub group. 
+To push new data to the visualizer, you will need to:
 1. Clone the repository locally
 2. Add new data as it is generated
 3. Commit and push the new data when you are ready for it to go live
@@ -10,12 +10,12 @@ Start by cloning the JGEnglishLab.github.io repository.
 
 Do this by running `git clone https://github.com/JGEnglishLab/JGEnglishLab.github.io.git` in the directory where you want to keep all the data and code.
 
-Then delete the `tre_mpra/` dirctory and the `mpra_vis.html` file. You will not need either of them.
+Then delete the `tre_mpra/` directory and the `mpra_vis.html` file. You will not need either of them.
 
 You only need to clone the repository once. After you do, you can come back and add new data whenever you want.
 
 # Add new data
-When you have new data that you are want to go live there are a few steps that you need to take.
+When you have new data that you are want to go live, there are a few steps that you need to take.
 1. Add the raw data
 2. Download and add the gnomad file
 3. Modify the `metaData.tsv` file
@@ -24,7 +24,7 @@ When you have new data that you are want to go live there are a few steps that y
 6. Run wrangle.R
 
 ## Add raw data
-All of the raw data should be kept in `/dms/data/raw_data`.
+All of the raw data should be kept in the `/dms/data/raw_data` directory.
 
 The raw data is assumed to look like this. `wrangle.R` takes this input format and converts it to data used by the visualizer.
 
