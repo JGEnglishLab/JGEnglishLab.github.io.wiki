@@ -43,7 +43,7 @@ Search for your protein of interest.
 
 Make sure that the variant that you pulled up is the exact same as the one that you are used in your DMS.
 
-Once you are sure that you have the correct variant pulled up scroll down to the "gnomAD variants" section. Uncheck `pLoF`, `Synonymous` and `Other`. Make sure `Missense / Inframe indel` is the only box checked. Then click `Export variants to CSV`. Put the downloaded file in the `gnomad/` dirctory.
+Once you are sure that you have the correct variant pulled up scroll down to the "gnomAD variants" section. Uncheck `pLoF`, `Synonymous` and `Other`. Make sure `Missense / Inframe indel` is the only box checked. Then click `Export variants to CSV`. Put the downloaded file in the `/dms/data/gnomad/` dirctory.
 
 
 <img width="1100" alt="Screen Shot 2024-03-20 at 3 50 06 PM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/806d9dfd-ed5f-435b-ae85-b7031824c960">
@@ -57,7 +57,7 @@ This is the name of the protein. This is how the name will show up in the drop d
 ![Screen Shot 2024-03-20 at 4 02 30 PM](https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/21a26138-cff7-4143-bbb9-d1795ea58fa4)
 
 2. `raw_file`
-Put the exact name of the raw file that you put in the `raw_file/` directory.
+Put the exact name of the raw file that you put in the `dms/data/raw_file/` directory.
 
 3. `gpcrdb_id`
 You only need to add this if the protein that you are adding is a gpcr. To find the `gpcrdb_id` go to the [gpcr_db website](https://gpcrdb.org/). Search the name of your gpcr. The name in the parenthesis is the `gpcrdb_id`. For example, when I search GPR68, I can see that "ogr1_human" is the `gpcrdb_id`. 
@@ -65,7 +65,7 @@ You only need to add this if the protein that you are adding is a gpcr. To find 
 <img width="588" alt="Screen Shot 2024-03-20 at 4 13 49 PM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/9d660a15-2d69-4ba4-998b-b632d85ad09b">
 
 4. `gnomad_file`
-Put the exact name of the gnomad file that you put in the `gnomad/` dirctory.
+Put the exact name of the gnomad file that you put in the `dms/data/gnomad/` dirctory.
 
 ## Modify description.json
 
@@ -75,7 +75,7 @@ If the protein that you are adding is a gpcr. Go to [gpcr_db website](https://gp
 <img width="154" alt="Screen Shot 2024-03-21 at 11 11 41 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/4b3f2189-4998-4247-8641-21e7eb86c274">
 
 
-After expanding all the squares click the download button and select the "SVG" option. Save the SVG in the snake folder. Change the name of the file to be the name of your protein that you put in `metaData.tsv`. For example, `GPR68.svg`.
+After expanding all the squares click the download button and select the "SVG" option. Save the SVG in the `/dms/data/snake/` directory. Change the name of the file to be the name of your protein that you put in `metaData.tsv`. For example, `GPR68.svg`.
 
 
 ## Run wrangle.R
