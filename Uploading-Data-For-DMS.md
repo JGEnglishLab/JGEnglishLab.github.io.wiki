@@ -1,5 +1,5 @@
 # Overview
-For those who want to maintain and push data to the you will need to be a member of the JGEnglishLab github group. 
+For those who want to maintain code and push new data to the you will need to be a member of the JGEnglishLab github group. 
 To push new data to the visualizer you will need to
 1. Clone the repository locally
 2. Add new data as it is generated
@@ -69,3 +69,24 @@ Put the exact name of the gnomad file that you put in the `gnomad/` dirctory.
 ## Modify description.json
 
 ## Download snakeplot from gpcrdb
+If the protein that you are adding is a GPCR. Go to [gpcr_db website](https://gpcrdb.org/) and download an SVG of the snakeplot. It's important to note, that the N and C terminal domains, as well as the intra and extra cellular domains are hidden by default. Before downloading the SVG you must click on the squares to expand them.
+
+<img width="154" alt="Screen Shot 2024-03-21 at 11 11 41 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/4b3f2189-4998-4247-8641-21e7eb86c274">
+
+
+After expanding all the squares click the download button and select the "SVG" option. Save the SVG in the snake folder. Change the name of the file to be the name of your protein that you put in `metaData.tsv`. For example, `GPR68.svg`.
+
+# Commit and push the new data
+
+## Checking it locally
+
+Before you actually push anything to github, I recommend that you the the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Clicker on the extension window 
+<img width="28" alt="Screen Shot 2024-03-21 at 11 25 38 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/1f2a4677-ba4a-4dc7-b0ed-7d29f22dc3b1"> and install "Liver Server"
+<img width="211" alt="Screen Shot 2024-03-21 at 11 26 37 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/34fb974b-5ef6-4d3b-ad9d-37096f9f8a68">
+
+After it is installed. Open the directory where you cloned the repository. Then click "Go Live" button. (Should be on the bottom right hand side of the screen.)<img width="88" alt="Screen Shot 2024-03-21 at 11 29 56 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/2f27b242-baf5-4fa9-b645-6c80c2856c3d">
+
+That should open a tab in your internet browser. Click on dms_vis.html to open the visualization. This will pull up a local version of the visualization. Verify that everything looks right. If it does then you are ready to push your data.
+
+## Going live
+
