@@ -1,5 +1,5 @@
 # Overview
-For those who want to maintain code and push new data to the you will need to be a member of the JGEnglishLab github group. 
+For those who want to maintain code and push new data to the visualization you will need to be a member of the JGEnglishLab github group. 
 To push new data to the visualizer you will need to
 1. Clone the repository locally
 2. Add new data as it is generated
@@ -8,11 +8,11 @@ To push new data to the visualizer you will need to
 # Clone the repository
 Start by cloning the JGEnglishLab.github.io repository. 
 
-Do this by running `git clone https://github.com/JGEnglishLab/JGEnglishLab.github.io.git` in the directory where you want to keep all the data.
+Do this by running `git clone https://github.com/JGEnglishLab/JGEnglishLab.github.io.git` in the directory where you want to keep all the data and code.
 
 Then delete the `tre_mpra/` dirctory and the `mpra_vis.html` file. You will not need either of them.
 
-You only need to clone the repository once. After you do you can come back and add new data whenever you want.
+You only need to clone the repository once. After you do, you can come back and add new data whenever you want.
 
 # Add new data
 When you have new data that you are want to go live there are a few steps that you need to take.
@@ -51,26 +51,26 @@ Once you are sure that you have the correct variant pulled up scroll down to the
 ## Modify metaData.tsv
 The `metaData.tsv` file helps to map input files to your protein. There are 4 columns in `metaData.tsv`. 
 
-1. protein
+1. `protein`
 This is the name of the protein. This is how the name will show up in the drop down of the visualization.
 
 ![Screen Shot 2024-03-20 at 4 02 30 PM](https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/21a26138-cff7-4143-bbb9-d1795ea58fa4)
 
-2. raw_file
-Put the exact name of the raw file that you put in the `raw_file` directory.
+2. `raw_file`
+Put the exact name of the raw file that you put in the `raw_file/` directory.
 
-3. gpcrdb_id
-You only need to add this if the protein that you are adding is a gpcr. To find the gpcrdb go to the [gpcr_db website](https://gpcrdb.org/). Search the your gpcr. The name in the parenthesis is the gpcrdb_id. For example, when I search GPR68, I can see that "ogr1_human" is the gpcrdb_id. 
+3. `gpcrdb_id`
+You only need to add this if the protein that you are adding is a gpcr. To find the `gpcrdb_id` go to the [gpcr_db website](https://gpcrdb.org/). Search the name of your gpcr. The name in the parenthesis is the `gpcrdb_id`. For example, when I search GPR68, I can see that "ogr1_human" is the `gpcrdb_id`. 
 
 <img width="588" alt="Screen Shot 2024-03-20 at 4 13 49 PM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/9d660a15-2d69-4ba4-998b-b632d85ad09b">
 
-4. gnomad_file
+4. `gnomad_file`
 Put the exact name of the gnomad file that you put in the `gnomad/` dirctory.
 
 ## Modify description.json
 
 ## Download snakeplot from gpcrdb
-If the protein that you are adding is a GPCR. Go to [gpcr_db website](https://gpcrdb.org/) and download an SVG of the snakeplot. It's important to note, that the N and C terminal domains, as well as the intra and extra cellular domains are hidden by default. Before downloading the SVG you must click on the squares to expand them.
+If the protein that you are adding is a gpcr. Go to [gpcr_db website](https://gpcrdb.org/), search for your gpcr, and download an SVG of the snakeplot. It's important to note, that the N and C terminal domains, as well as the intra and extra cellular domains are hidden by default. Before downloading the SVG you must click on the squares to expand them.
 
 <img width="154" alt="Screen Shot 2024-03-21 at 11 11 41 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/4b3f2189-4998-4247-8641-21e7eb86c274">
 
@@ -79,7 +79,7 @@ After expanding all the squares click the download button and select the "SVG" o
 
 
 ## Run wrangle.R
-wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the directory. So if you do not want lose the original, give it a new name or save it somewhere else. rename the old copy. 
+wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the directory. So if you do not want lose the original, give it a new name or save it somewhere else. 
 
 To run wrangle.R simply open a terminal in the directory that contains `wrangle.R` and run `Rscript wrangle.R`.
 
