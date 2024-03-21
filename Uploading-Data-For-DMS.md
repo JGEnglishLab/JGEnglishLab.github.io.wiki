@@ -24,7 +24,7 @@ When you have new data that you are want to go live there are a few steps that y
 6. Run wrangle.R
 
 ## Add raw data
-All of the raw data should be kept in /dms/data/raw_data.
+All of the raw data should be kept in `/dms/data/raw_data`.
 
 The raw data is assumed to look like this. `wrangle.R` takes this input format and converts it to data used by the visualizer.
 
@@ -87,11 +87,11 @@ To run wrangle.R simply open a terminal in the directory that contains `wrangle.
 
 ## Checking it locally
 
-Before you actually push anything to github, I recommend that you the the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Click on the extension window 
-<img width="28" alt="Screen Shot 2024-03-21 at 11 25 38 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/1f2a4677-ba4a-4dc7-b0ed-7d29f22dc3b1"> and install "Liver Server"
+Before you actually push anything to github, I recommend that you test the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Click on the extension window 
+<img width="28" alt="Screen Shot 2024-03-21 at 11 25 38 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/1f2a4677-ba4a-4dc7-b0ed-7d29f22dc3b1"> and install "Live Server"
 <img width="211" alt="Screen Shot 2024-03-21 at 11 26 37 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/34fb974b-5ef6-4d3b-ad9d-37096f9f8a68">
 
-After it is installed. Open the directory where you cloned the repository. Then click "Go Live" button. (Should be on the bottom right hand side of the screen.)<img width="88" alt="Screen Shot 2024-03-21 at 11 29 56 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/2f27b242-baf5-4fa9-b645-6c80c2856c3d">
+After it is installed. Open the directory in Visual Studio Code where you cloned the repository. Then click "Go Live" button. (Should be on the bottom right hand side of the screen.)<img width="88" alt="Screen Shot 2024-03-21 at 11 29 56 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/2f27b242-baf5-4fa9-b645-6c80c2856c3d">
 
 That should open a tab in your internet browser. Click on dms_vis.html to open the visualization. This will pull up a local version of the visualization. Verify that everything looks right. If it does then you are ready to push your data.
 
