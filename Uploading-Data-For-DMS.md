@@ -79,7 +79,7 @@ After expanding all the squares click the download button and select the "SVG" o
 
 
 ## Run wrangle.R
-wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the directory. So if you do not want this to happen rename the old copy. 
+wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the directory. So if you do not want lose the original, give it a new name or save it somewhere else. rename the old copy. 
 
 To run wrangle.R simply open a terminal in the directory that contains `wrangle.R` and run `Rscript wrangle.R`.
 
