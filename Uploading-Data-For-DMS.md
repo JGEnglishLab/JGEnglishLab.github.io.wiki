@@ -80,7 +80,7 @@ After expanding all the squares click the download button and select the "SVG" o
 
 ## Checking it locally
 
-Before you actually push anything to github, I recommend that you the the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Clicker on the extension window 
+Before you actually push anything to github, I recommend that you the the visualizer locally to make sure everything looks they way it should. To do this, install [Visual Studio Code](https://code.visualstudio.com/download). Click on the extension window 
 <img width="28" alt="Screen Shot 2024-03-21 at 11 25 38 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/1f2a4677-ba4a-4dc7-b0ed-7d29f22dc3b1"> and install "Liver Server"
 <img width="211" alt="Screen Shot 2024-03-21 at 11 26 37 AM" src="https://github.com/JGEnglishLab/JGEnglishLab.github.io/assets/64994860/34fb974b-5ef6-4d3b-ad9d-37096f9f8a68">
 
