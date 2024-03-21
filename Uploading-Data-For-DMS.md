@@ -21,6 +21,7 @@ When you have new data that you are want to go live there are a few steps that y
 3. Modify the `metaData.tsv` file
 4. Modify the `descriptions.json` file
 5. If you protein is a GPCR download the snakeplot svg
+6. Run wrangle.R
 
 ## Add raw data
 All of the raw data should be kept in /dms/data/raw_data.
@@ -75,6 +76,12 @@ If the protein that you are adding is a GPCR. Go to [gpcr_db website](https://gp
 
 
 After expanding all the squares click the download button and select the "SVG" option. Save the SVG in the snake folder. Change the name of the file to be the name of your protein that you put in `metaData.tsv`. For example, `GPR68.svg`.
+
+
+## Run wrangle.R
+wrangle.R will read all of the raw data, and format it to be compatible with the visualizer. The output of the script is `dms_data_wrangled.csv`. The script will overwrite the `dms_data_wrangled.csv` file that is currently in the directory. So if you do not want this to happen rename the old copy. 
+
+To run wrangle.R simply open a terminal in the directory that contains `wrangle.R` and run `Rscript wrangle.R`.
 
 # Commit and push the new data
 
