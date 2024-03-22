@@ -68,6 +68,35 @@ You only need to add this if the protein that you are adding is a gpcr. To find 
 Put the exact name of the gnomad file that you put in the `dms/data/gnomad/` dirctory.
 
 ## Modify description.json
+The `description.json` file contains information about the protein and your conditions. Create a new entry with the information about your protein/conditions. Replace all the text that starts with "INSERT_". If a entry isn't applicable you can delete it.
+
+Here are a few important notes.
+1. Replace "INSERT_NAME_OF_YOUR_PROTEIN" with the name of your protein. This must match the name that you put in the `protein` column in `metaData.tsv`.
+2. "INSERT_INSERTION_INFO" should be replaced with something like this (If you have insertions) "i1 = insert G, i2 = insert GS, i3 = insert GSG".
+3. Add as many conditions as you have. The "INSERT_CONDITION_1" line should be replaced with the condition name in the raw data file. (The names across the top row)
+4. Try to keep all the descriptions brief.
+
+```
+"INSERT_NAME_OF_YOUR_PROTEIN": {
+    "experiment_description": "INSERT_EXPERIMENT_DESCRIPTION",
+    "protein_type": "INSERT_PROTEIN_TYPE",
+    "publication_name": "INSERT_NAME_OF_PUBLICATION",
+    "publication_link": "INSERT_URL",
+    "insertion_info": "INSERT_INSERTION_INFO",
+    "conditions": {
+      "INSERT_CONDITION_1": {
+        "low": "INSERT_CONDITION_1_LOW_EFFECT_SIZE_DESCRIPTION",
+        "high": "INSERT_CONDITION_1_HIGH_EFFECT_SIZE_DESCRIPTION",
+        "assay_description": "INSERT_CONDITION_1_ASSAY_DESCRIPTION"
+      },
+      "INSERT_CONDITION_2": {
+        "low": "INSERT_CONDITION_2_LOW_EFFECT_SIZE_DESCRIPTION",
+        "high": "INSERT_CONDITION_2_LOW_EFFECT_SIZE_DESCRIPTION",
+        "assay_description": "INSERT_CONDITION_2_LOW_EFFECT_SIZE_DESCRIPTION"
+      }
+    }
+  }
+```
 
 ## Download snakeplot from gpcrdb
 If the protein that you are adding is a gpcr. Go to [gpcr_db website](https://gpcrdb.org/), search for your gpcr, and download an SVG of the snakeplot. It's important to note, that the N and C terminal domains, as well as the intra and extra cellular domains are hidden by default. Before downloading the SVG you must click on the squares to expand them.
